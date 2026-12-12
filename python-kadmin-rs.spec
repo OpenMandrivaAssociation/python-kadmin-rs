@@ -12,7 +12,6 @@ BuildSystem:	python
 BuildRequires:	python
 BuildRequires:	pkgconfig(python)
 BuildRequires:	pkgconfig(krb5)
-BuildRequires:	clang
 BuildRequires:	clang-devel
 BuildRequires:	rust
 BuildRequires:	cargo
